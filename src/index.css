@@ -1,0 +1,52 @@
+/* If you want to use the Tailwind CLI/build pipeline, replace this
+   quick CDN approach with a proper PostCSS + Tailwind setup.
+   For a fast dev preview we load Tailwind from CDN in index.html.
+*/
+
+/* ========== CUSTOM COLOR VARIABLES ========== */
+/* Add your brand colors here - these will be used throughout the site */
+:root {
+  --color-navy: #0a1a2f; /* Primary dark blue */
+  --color-coral: #f25c8c; /* Accent coral/pink */
+  --color-mustard: #f2c14e; /* Accent yellow */
+  --color-electric-blue: #1aa7ec; /* Accent blue */
+}
+
+/* ========== CUSTOM STYLES ========== */
+/* Blueprint grid background for design elements */
+.blueprint-grid {
+  background-image: linear-gradient(
+      rgba(26, 167, 236, 0.1) 1px,
+      transparent 1px
+    ),
+    linear-gradient(90deg, rgba(26, 167, 236, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Smooth scrolling for better user experience */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Text truncation utility */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Floating animation for decorative elements */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
